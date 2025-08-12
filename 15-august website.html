@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>Indian Flag Hoisting</title>
+<style>
+body {
+  margin: 0;
+  background: linear-gradient(#87CEEB, #E0F7FA);
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  text-align: center;
+  height: 100vh;
+}
+h2 {
+  color: white;
+  text-shadow: 2px 2px 4px black;
+  margin-top: 20px;
+  font-size: 28px;
+}
+.mono {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  box-shadow: -25px 0 0 white, 25px 0 0 white;
+  opacity: 0.8;
+  animation: moveMono 30s linear infinite;
+}
+.mono.small { width: 40px; height: 25px; animation-duration: 40s; }
+.mono.large { width: 80px; height: 50px; animation-duration: 40s; }
+@keyframes moveMono { 0% { left: -100px; } 100% { left: 110%; } }
+.vasu {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #444;
+  width: 10px;
+  height: 90vh;
+  top: 80px;
+  bottom: 0;
+  box-shadow: 2px 0 5px rgba(0,0,0,0.3);
+  z-index: 1;
+}
+.rope {
+  position: absolute;
+  left: calc(50% - 5px);
+  top: 200px;
+  width: 2px;
+  height: 60px;
+  background: #d2b48c;
+  animation: swing 2s ease-in-out infinite;
+  transform-origin: top;
+}
+@keyframes swing {
+  0%,100% { transform: rotate(1deg); }
+  50% { transform: rotate(-1deg); }
+}
+.flag {
+  width: 300px;
+  height: 200px;
+  position: relative;
+  left: 50%;
+  transform: translateX(10px);
+  animation: wave 2s infinite ease-in-out;
+  transform-origin: left center;
+}
+@keyframes wave {
+  0%,100% { transform: perspective(600px) rotateY(0deg); }
+  50% { transform: perspective(600px) rotateY(10deg); }
+}
+.stripe {
+  height: 33.33%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.saffron { background: #FF9933; }
+.white { background: white; }
+.green { background: #138808; }
+.chakra {
+  width: 48px;
+  height: 48px;
+}
+.chakra circle {
+  stroke: #000080;
+  stroke-width: 3;
+  fill: none;
+}
+.chakra line {
+  stroke: #000080;
+  stroke-width: 2;
+}
+.flag-wrapper {
+  position: absolute;
+  top: 400px;
+  left: calc(50% - 150px);
+  transition: top 8s ease-in-out;
+  z-index: 2;
+}
+.sound-btn {
+  position: fixed;
+  bottom: 50px;
+  left: 50px;
+  background: white;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+}
+.sound-btn svg {
+  width: 30px;
+  height: 30px;
+  fill: #FF9933;
+}
+</style>
+</head>
+<body>
+
+<h2> 15 अगस्त की हार्दिक शुभकामनाएं</h2>
+
+<div class="mono large" style="top: 80px; animation-delay: 0s;"></div>
+<div class="mono small" style="top: 150px; animation-delay: 2s;"></div>
+<div class="mono large" style="top: 220px; animation-delay: 4s;"></div>
+
+<div class="vasu"></div>
+<div class="rope"></div>
+
+<div id="flagWrapper" class="flag-wrapper">
+  <div class="flag">
+    <div class="stripe saffron"></div>
+    <div class="stripe white">
+      <svg class="chakra" viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="45"/>
+        <g>
+          <line x1="50" y1="50" x2="50" y2="5"/>
+          <line x1="50" y1="50" x2="72.5" y2="10"/>
+          <line x1="50" y1="50" x2="89" y2="27"/>
+          <line x1="50" y1="50" x2="95" y2="50"/>
+          <line x1="50" y1="50" x2="89" y2="73"/>
+          <line x1="50" y1="50" x2="72.5" y2="90"/>
+          <line x1="50" y1="50" x2="50" y2="95"/>
+          <line x1="50" y1="50" x2="27.5" y2="90"/>
+          <line x1="50" y1="50" x2="11" y2="73"/>
+          <line x1="50" y1="50" x2="5" y2="50"/>
+          <line x1="50" y1="50" x2="11" y2="27"/>
+          <line x1="50" y1="50" x2="27.5" y2="10"/>
+          <line x1="50" y1="50" x2="61" y2="6"/>
+          <line x1="50" y1="50" x2="82" y2="17"/>
+          <line x1="50" y1="50" x2="94" y2="38"/>
+          <line x1="50" y1="50" x2="94" y2="62"/>
+          <line x1="50" y1="50" x2="82" y2="83"/>
+          <line x1="50" y1="50" x2="61" y2="94"/>
+          <line x1="50" y1="50" x2="39" y2="94"/>
+          <line x1="50" y1="50" x2="18" y2="83"/>
+          <line x1="50" y1="50" x2="6" y2="62"/>
+          <line x1="50" y1="50" x2="6" y2="38"/>
+          <line x1="50" y1="50" x2="18" y2="17"/>
+          <line x1="50" y1="50" x2="39" y2="6"/>
+        </g>
+      </svg>
+    </div>
+    <div class="stripe green"></div>
+  </div>
+</div>
+
+<div class="sound-btn" id="soundBtn">
+  <svg viewBox="0 0 64 64">
+    <path d="M16 24v16h12l12 12V12L28 24H16zM46.627 17.373a16 16 0 010 22.627m5.656-28.284a24 24 0 010 33.941"/>
+  </svg>
+</div>
+
+<audio id="anthem" src="https://jhasuraj.com/music/files/jana-gana-mana/Jana%20Gana%20Mana%20-%20Suraj's%20attempt%202%20(MP3%20320kbps,%2044.1kHz).mp3"></audio>
+
+<script>
+function playAnthem(){
+  let anthem = document.getElementById("anthem");
+  anthem.play();
+  document.getElementById("flagWrapper").style.top = "100px";
+}
+setTimeout(() => {
+  playAnthem();
+}, 4000);
+document.getElementById("soundBtn").addEventListener("click", playAnthem);
+</script>
+
+</body>
+</html>
